@@ -1,0 +1,17 @@
+{
+  "name": "simple-beatty-sequence",
+  "version": "0.1.0",
+  "description": "Divides the positive integers into two Beatty sequences from an irrational parameter.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "dependencies": {}
+}
